@@ -25,7 +25,7 @@ A comprehensive bash script for maintaining and optimizing Arch Linux systems.
 
 1. Clone this repository or download the script:
    ```bash
-   git clone https://github.com/WizardBitter/Archtuneup.git
+   git clone https://github.com/waarmachine/Archtuneup.git
    cd Archtuneup
    chmod +x archtuneup.sh
    ./archtuneup.sh
